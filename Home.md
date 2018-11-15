@@ -1,4 +1,3 @@
-# HOME
 ***
 
 ![](https://cdn.bulbagarden.net/upload/thumb/d/d2/Pok%C3%A9mon_logo_English.png/250px-Pok%C3%A9mon_logo_English.png)
