@@ -1,2 +1,2 @@
-[Click here for Raichu] (Raichu)
-[Clic here for Home] (Home)
+[Click here for Raichu](Raichu)
+[Clic here for Home](Home)
