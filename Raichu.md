@@ -1,2 +1,3 @@
-[Clic here for Pikachu] (Pikachu)
-[Clic here for Home] (Home)
+[Clic here for Pikachu](Pikachu)
+
+[Clic here for Home](Home)
